@@ -1,0 +1,21 @@
+{
+  "build": {
+    "target": "gen"
+  },
+  "[development]": {
+    "db": {
+      "kind": "sqlite",
+      "credentials": {
+        "url": "db.sqlite"
+      }
+    }
+  },
+  "requires": {
+    "db": {
+      "kind": "sqlite",
+      "credentials": {
+        "url": "db.sqlite"
+      }
+    }
+  }
+}

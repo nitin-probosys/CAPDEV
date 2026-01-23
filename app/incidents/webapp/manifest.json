@@ -1,0 +1,130 @@
+{
+  "_version": "1.58.0",
+  "sap.app": {
+    "id": "servicenow.incidents.app",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "applicationVersion": {
+      "version": "1.0.0"
+    },
+    "startupParameters": {
+      "allowDynamicVizSelection": false
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/odata/v4/incident-service/",
+        "type": "OData",
+        "settings": {
+          "localUri": "localService/metadata.xml"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "sap-icon://task",
+      "favIcon": "",
+      "phone": "",
+      "phoneHighDpi": "",
+      "tablet": "",
+      "tabletHighDpi": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    },
+    "supportedThemes": [
+      "sap_fiori_3",
+      "sap_fiori_3_dark",
+      "sap_horizon",
+      "sap_horizon_dark"
+    ]
+  },
+  "sap.ui5": {
+    "flexEnabled": false,
+    "dependencies": {
+      "minUI5Version": "1.108.0",
+      "libs": {
+        "sap.ui.core": {},
+        "sap.m": {},
+        "sap.ui.layout": {},
+        "sap.f": {},
+        "sap.suite.ui.microchart": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "servicenow.incidents.app.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "groupId": false
+        }
+      }
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "viewPath": "servicenow.incidents.app.view",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "async": true
+      },
+      "routes": [
+        {
+          "pattern": "",
+          "name": "RouteMain",
+          "target": [
+            "TargetMain"
+          ]
+        },
+        {
+          "pattern": "incident/{incidentId}",
+          "name": "RouteDetail",
+          "target": [
+            "TargetDetail"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetMain": {
+          "viewType": "XML",
+          "viewName": "IncidentList",
+          "viewId": "incidentList"
+        },
+        "TargetDetail": {
+          "viewType": "XML",
+          "viewName": "IncidentDetail",
+          "viewId": "incidentDetail"
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    }
+  },
+  "sap.platform.abap": {
+    "uri": ""
+  },
+  "sap.platform.hcp": {
+    "uri": ""
+  }
+}

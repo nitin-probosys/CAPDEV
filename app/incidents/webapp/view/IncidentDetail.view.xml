@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mvc:View
+  controllerName="servicenow.incidents.app.controller.IncidentDetail"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:f="sap.ui.layout.form"
+  xmlns:core="sap.ui.core"
+  displayBlock="true">
+  <Page
+    id="incidentDetailPage"
+    title="{incident>/number}"
+    showNavButton="true"
+    navButtonPress="onNavBack">
+    
+    <ScrollContainer horizontal="false" vertical="true" focusable="true">
+      <VBox class="sapUiSmallMargin">
+        <f:SimpleForm editable="false" layout="ResponsiveGridLayout">
+          <f:content>
+            <Label text="{i18n>incidentNumberLabel}" />
+            <Text text="{incident>/number}" />
+            
+            <Label text="{i18n>priorityLabel}" />
+            <Text text="{incident>/priority}" />
+            
+            <Label text="{i18n>statusLabel}" />
+            <Text text="{incident>/status}" />
+            
+            <Label text="{i18n>assignedToLabel}" />
+            <Text text="{incident>/assigned_to}" />
+            
+            <Label text="{i18n>urgencyLabel}" />
+            <Text text="{incident>/urgency}" />
+            
+            <Label text="{i18n>impactLabel}" />
+            <Text text="{incident>/impact}" />
+            
+            <Label text="{i18n>createdOnLabel}" />
+            <Text text="{incident>/created_on}" />
+            
+            <Label text="{i18n>descriptionLabel}" />
+            <Text text="{incident>/description}" />
+          </f:content>
+        </f:SimpleForm>
+      </VBox>
+    </ScrollContainer>
+  </Page>
+</mvc:View>

@@ -1,0 +1,32 @@
+{
+  "name": "servicenow-incidents-app",
+  "version": "1.0.0",
+  "description": "CAP Application to consume ServiceNow incidents",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nitin-probosys/CAPDEV"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "start": "cds run",
+    "build": "cds build/all --clean",
+    "dev": "cds watch",
+    "lint": "eslint .",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@sap/cds": "^7.0.0",
+    "@sap/cds-dk": "^7.0.0",
+    "eslint": "^8.0.0"
+  },
+  "dependencies": {
+    "@sap/xssec": "^3.2.0",
+    "express": "^4.18.0",
+    "axios": "^1.6.0",
+    "csv-parse": "^5.4.0",
+    "dotenv": "^16.0.0"
+  }
+}

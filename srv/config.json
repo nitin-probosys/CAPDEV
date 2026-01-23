@@ -1,0 +1,14 @@
+{
+  "servicenow": {
+    "instance": "${SERVICENOW_INSTANCE}",
+    "username": "${SERVICENOW_USERNAME}",
+    "password": "${SERVICENOW_PASSWORD}",
+    "table": "incident",
+    "timeout": 30000,
+    "maxRetries": 3
+  },
+  "app": {
+    "port": 4004,
+    "basePath": "/incidents"
+  }
+}

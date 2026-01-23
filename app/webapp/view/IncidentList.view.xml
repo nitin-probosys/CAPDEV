@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mvc:View
+  controllerName="servicenow.incidents.app.controller.IncidentList"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core"
+  xmlns:f="sap.ui.layout.form"
+  xmlns:mc="sap.ui.mdc"
+  displayBlock="true">
+  <Page id="incidentListPage" title="{i18n>title}" showNavButton="false">
+    <headerContent>
+      <Button id="refreshBtn" icon="sap-icon://refresh" press="onRefresh" tooltip="{i18n>refreshButton}" />
+      <Button id="syncBtn" icon="sap-icon://synchronize" press="onSync" tooltip="{i18n>syncButton}" type="Emphasized" />
+    </headerContent>
+    
+    <SearchField 
+      id="searchField"
+      placeholder="{i18n>searchPlaceholder}"
+      search="onSearch"
+      width="100%" />
+    
+    <List
+      id="incidentList"
+      items="{
+        path: '/Incidents',
+        filters: '{filterPath}'
+      }"
+      noDataText="{i18n>noDataText}"
+      selectionMode="Single"
+      itemPress="onIncidentSelect">
+      <StandardListItem
+        id="incidentListItem"
+        title="{number}"
+        description="{title}"
+        info="{state}"
+        infoState="{
+          path: 'state',
+          formatter: '.formatState'
+        }">
+        <attributes>
+          <ObjectAttribute text="{assignment_group}" title="{i18n>priorityLabel}" />
+          <ObjectAttribute text="{assigned_to}" title="{i18n>assignedToLabel}" />
+        </attributes>
+      </StandardListItem>
+    </List>
+  </Page>
+</mvc:View>

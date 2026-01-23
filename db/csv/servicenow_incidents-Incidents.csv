@@ -1,0 +1,7 @@
+ID,number,title,description,priority,state,assignment_group,assigned_to,created_on,updated_on,urgency,impact,status
+550e8400-e29b-41d4-a716-446655440001,INC0010001,Login Issue,Unable to login to system,2,1,Support Team,John Smith,2024-01-15T10:30:00Z,2024-01-15T14:45:00Z,2,1,In Progress
+550e8400-e29b-41d4-a716-446655440002,INC0010002,Database Connection Error,Database connection timeout,1,2,Database Team,Jane Doe,2024-01-14T09:15:00Z,2024-01-15T16:20:00Z,1,2,Resolved
+550e8400-e29b-41d4-a716-446655440003,INC0010003,Email Service Down,Email service not working,1,1,Email Team,Mike Johnson,2024-01-15T11:00:00Z,2024-01-15T12:00:00Z,1,1,In Progress
+550e8400-e29b-41d4-a716-446655440004,INC0010004,Performance Issue,Application is slow,3,1,Performance Team,Sarah Williams,2024-01-15T13:30:00Z,2024-01-15T15:10:00Z,3,2,In Progress
+550e8400-e29b-41d4-a716-446655440005,INC0010005,Missing Report,Can't access report,2,1,Reporting Team,Tom Brown,2024-01-15T08:45:00Z,2024-01-15T09:30:00Z,2,2,Open
+550e8400-e29b-41d4-a716-446655440006,INC0010006,UI5 Component Load Failure,Failed to load UI5 component 'app/Component.js' from /$fiori-preview/IncidentService/Incidents/app/Component.js. ModuleError: script load error at HTMLScriptElement. Error message: Error likely caused by Module not found or incorrect path.,1,1,Support Team,Support Engineer,2026-01-22T14:15:20Z,2026-01-22T14:15:20Z,1,1,Open
